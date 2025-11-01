@@ -1,0 +1,16 @@
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\allTags.json
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\selfClosingTags.json
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\PractiCode_2_HtmlSerializer.exe
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\PractiCode_2_HtmlSerializer.deps.json
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\PractiCode_2_HtmlSerializer.runtimeconfig.json
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\PractiCode_2_HtmlSerializer.dll
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\bin\Debug\net6.0\PractiCode_2_HtmlSerializer.pdb
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.GeneratedMSBuildEditorConfig.editorconfig
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.AssemblyInfoInputs.cache
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.AssemblyInfo.cs
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.csproj.CoreCompileInputs.cache
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.dll
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\refint\PractiCode_2_HtmlSerializer.dll
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.pdb
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\PractiCode_2_HtmlSerializer.genruntimeconfig.cache
+E:\תכנות שנה ב\praktiCode\PractiCode_2_HtmlSerializer\PractiCode_2_HtmlSerializer\obj\Debug\net6.0\ref\PractiCode_2_HtmlSerializer.dll
